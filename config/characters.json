@@ -1,0 +1,19 @@
+{
+  "runs": "../../../work/facelab",
+  "evidence": "../../FaceLabData/Baseline.zip",
+  "blender": "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe",
+  "ue": "D:/UE_5.8",
+  "characters": {
+    "char01": {
+      "name": "长直发",
+      "input": "../../../inputs/hy_gen_models/20261223154356_7d2bd35d.glb",
+      "chin": 0
+    },
+    "char02": {
+      "name": "双丸子头",
+      "input": "../../../inputs/hy_gen_models/20261223194627_ef239228.glb",
+      "front": "../../../inputs/reference_pics/20261223194627_ef239228/Gemini_Generated_Image_4c372e5fc9ce2105.jpeg",
+      "chin": 1
+    }
+  }
+}

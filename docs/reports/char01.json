@@ -1,0 +1,608 @@
+{
+  "character": "char01",
+  "passed": true,
+  "checks": [
+    {
+      "name": "输入与配置",
+      "passed": true,
+      "detail": "模型、正面参考和下巴设置一致"
+    },
+    {
+      "name": "人工复核清单",
+      "passed": true,
+      "detail": "本次有 7 项待人工复核，新增 []，移除 []"
+    },
+    {
+      "name": "完整作业",
+      "passed": true,
+      "detail": "UE 形态键作业已完成"
+    },
+    {
+      "name": "最终 GLB 指纹",
+      "passed": true,
+      "detail": "模型与各阶段记录一致"
+    },
+    {
+      "name": "骨架",
+      "passed": true,
+      "detail": "23 个关节的名称、层级、变换和逆绑定矩阵一致"
+    },
+    {
+      "name": "网格",
+      "passed": true,
+      "detail": "两材质、顶点、三角索引、法线及 UV 一致"
+    },
+    {
+      "name": "蒙皮",
+      "passed": true,
+      "detail": "关节索引与权重一致，每顶点最多四个影响骨骼"
+    },
+    {
+      "name": "形态键",
+      "passed": true,
+      "detail": "38 个名称、顺序和实际变形数据一致"
+    },
+    {
+      "name": "中性模型",
+      "passed": true,
+      "detail": "形态键的来源一致"
+    },
+    {
+      "name": "FBX 回读",
+      "passed": true,
+      "detail": "文件、材质面数和 38 个形态键一致"
+    },
+    {
+      "name": "UE 导入",
+      "passed": true,
+      "detail": "导入 38 键、两个材质槽并保留法线"
+    },
+    {
+      "name": "运行时绑定",
+      "passed": true,
+      "detail": "15 个常规、5 个手动、18 个修正通道已绑定"
+    },
+    {
+      "name": "动作回读",
+      "passed": true,
+      "detail": "240 帧指令和权重一致"
+    },
+    {
+      "name": "口腔接触",
+      "passed": true,
+      "detail": "91 个姿势结果一致"
+    },
+    {
+      "name": "52 张画面",
+      "passed": true,
+      "detail": "两种风格各 26 张，逐帧 RGB 差异在容差内"
+    }
+  ],
+  "review": {
+    "current": [
+      "brow_L_fringe_occlusion",
+      "brow_R_fringe_occlusion",
+      "brow_area_asymmetry",
+      "check_oblique_inner_lids",
+      "detected_brow_lengths_asymmetric",
+      "inspect_occluded_eyebrow_ends",
+      "mouth_thin_on_uv0"
+    ],
+    "added": [],
+    "removed": []
+  },
+  "model": {
+    "sha256": "c9e79b537eeaaf1c3f7be700e3d897937e15f343c46505113e362950a90c4004",
+    "skeleton": {
+      "joints": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "UpperChest",
+        "Neck",
+        "Head",
+        "shoulder.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "toe.L",
+        "shoulder.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "toe.R"
+      ],
+      "sha256": "9ace6e691ea5c750a15efa29f353bb0225d7e00b43b3abc135e13d16815db9b1"
+    },
+    "surfaces": [
+      {
+        "slot": "AutoBody",
+        "vertices": 190360,
+        "triangles": 207997,
+        "uv": 0,
+        "indices": "48d44b3f3110318c7806465a4a0d08ef35d0443cc823ba92ed413aa8d377aa84",
+        "attributes": {
+          "POSITION": "396aef360e96da197adbe64bdfb0b3c60e1700e0b775a5af10259d1d6cfa4489",
+          "NORMAL": "5d5d60f1d99695a3394c8a5bef8b165d0237701c60f2e095bfa6164a8d4a6a5b",
+          "TEXCOORD_0": "b793cbfdd671688886056477f0b37a4fef8e70e26c9d408160c50c96a8fdc66b"
+        }
+      },
+      {
+        "slot": "AutoFace",
+        "vertices": 30578,
+        "triangles": 51741,
+        "uv": 1,
+        "indices": "c8c3742d19484ffab42eb1f821333369b1d54717481d2084398d0c57ac9dcc39",
+        "attributes": {
+          "POSITION": "ba76bb1cf8a04618d863b6b73f1c095b2683c5c17e5efb79993b478c299c69ea",
+          "NORMAL": "e0e1ee731b5334701124798db1444db3727cf1351a09109130fad757a0277afd",
+          "TEXCOORD_0": "bdd1a217466aeee19130caf9652cb270a6bb6358bf6cb7a4d3c77cf9cbd31888",
+          "TEXCOORD_1": "50d77ec0621d447c7cec9cac8adf6b227d6c4a22156cb3f6415567c9046ae80d"
+        }
+      }
+    ],
+    "weights": [
+      {
+        "max_influences": 4,
+        "used_joints": [
+          "Hips",
+          "Spine",
+          "Chest",
+          "UpperChest",
+          "Neck",
+          "Head",
+          "shoulder.L",
+          "upper_arm.L",
+          "forearm.L",
+          "hand.L",
+          "thigh.L",
+          "shin.L",
+          "foot.L",
+          "toe.L",
+          "shoulder.R",
+          "upper_arm.R",
+          "forearm.R",
+          "hand.R",
+          "thigh.R",
+          "shin.R",
+          "foot.R",
+          "toe.R"
+        ],
+        "sum_error": 1.4901161193847656e-07,
+        "minimum": 0.0,
+        "joints_sha256": "beb7551281625dc490807f2e2d86d840849e99fc41ee484bad1ef279c6804125",
+        "weights_sha256": "00e2c7b747156c576baaad57a7cc6decc07a752b74f4da5a0b873ccf4887be6a"
+      },
+      {
+        "max_influences": 1,
+        "used_joints": [
+          "Head"
+        ],
+        "sum_error": 0.0,
+        "minimum": 0.0,
+        "joints_sha256": "aa9674dcf4ebba11162d57605833ed414a55af598301536d31e87dc1919d2cdd",
+        "weights_sha256": "0d829f20b007429bd117387f0743ad30e6370db2a73962f2ef1fa048cfd06480"
+      }
+    ],
+    "morphs": {
+      "names": [
+        "Blink_R",
+        "Blink_L",
+        "HappyEyes",
+        "Joy",
+        "Angry",
+        "Sad",
+        "Surprise",
+        "Viseme_A",
+        "Viseme_I",
+        "Viseme_U",
+        "Viseme_E",
+        "Viseme_O",
+        "LookLeft",
+        "LookRight",
+        "LookUp",
+        "LookDown",
+        "IrisSmall",
+        "IrisLarge",
+        "JawOpen",
+        "TongueUp",
+        "JoyBrow",
+        "JoyLid_R",
+        "JoyLid_L",
+        "JoyMouth",
+        "AngryBrow",
+        "AngryLid_R",
+        "AngryLid_L",
+        "AngryMouth",
+        "SadBrow",
+        "SadLid_R",
+        "SadLid_L",
+        "SadMouth",
+        "SurpriseBrow",
+        "SurpriseLid_R",
+        "SurpriseLid_L",
+        "SurpriseMouth",
+        "BlinkMid_R",
+        "BlinkMid_L"
+      ],
+      "deltas": [
+        "4f1540d49b3e3e1c1097831cd05c5a73825178a31e4609ef0fa65928c16cecec",
+        "6bf6386a365c305b25348b9885b0e6bf297686d6d22c088e3e4c6c14638ccff8"
+      ]
+    }
+  },
+  "screenshots": {
+    "missing": [],
+    "extra": [],
+    "limits": {
+      "mae": 1.5,
+      "changed_fraction": 0.005,
+      "tile_mae": 12.0
+    },
+    "frames": {
+      "Custom_A.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Angry.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Blink.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_BlinkLow.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_BlinkSide.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_E.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_FollowOff.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_FollowOn.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Full.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Half.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_I.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Joy.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Left.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Low.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Mix.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Neutral.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_O.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Panel.png": {
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0,
+        "reference_title_xywh": [
+          101,
+          55,
+          53,
+          28
+        ],
+        "raw_mae": 0.041429375,
+        "passed": true,
+        "exceeded": []
+      },
+      "Custom_Profile.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Rake.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_RakeBlink.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Right.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Sad.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Surprise.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_U.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "Custom_Wink.png": {
+        "passed": true,
+        "mae": 0.0,
+        "changed_fraction": 0.0,
+        "tile_mae": 0.0
+      },
+      "MToon_A.png": {
+        "mae": 0.15128854166666666,
+        "changed_fraction": 2.6875e-05,
+        "tile_mae": 1.0242666666666667,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Angry.png": {
+        "mae": 0.15125041666666666,
+        "changed_fraction": 2.625e-05,
+        "tile_mae": 1.0241333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Blink.png": {
+        "mae": 0.14291854166666668,
+        "changed_fraction": 2.1875e-05,
+        "tile_mae": 0.8821333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_BlinkLow.png": {
+        "mae": 0.11134208333333333,
+        "changed_fraction": 3.5e-05,
+        "tile_mae": 1.1576,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_BlinkSide.png": {
+        "mae": 0.12947958333333334,
+        "changed_fraction": 8.125e-06,
+        "tile_mae": 1.2002666666666666,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_E.png": {
+        "mae": 0.15816833333333333,
+        "changed_fraction": 3.4375e-05,
+        "tile_mae": 1.0764,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_FollowOff.png": {
+        "mae": 0.13184708333333334,
+        "changed_fraction": 8.75e-06,
+        "tile_mae": 1.1453333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_FollowOn.png": {
+        "mae": 0.12949958333333333,
+        "changed_fraction": 1.75e-05,
+        "tile_mae": 0.9244,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Full.png": {
+        "mae": 0.07829875,
+        "changed_fraction": 2.3125e-05,
+        "tile_mae": 1.2778666666666667,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Half.png": {
+        "mae": 0.13909291666666668,
+        "changed_fraction": 1.375e-05,
+        "tile_mae": 0.9618666666666666,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_I.png": {
+        "mae": 0.14305020833333335,
+        "changed_fraction": 4.3125e-05,
+        "tile_mae": 0.9617333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Joy.png": {
+        "mae": 0.157396875,
+        "changed_fraction": 2.875e-05,
+        "tile_mae": 1.0761333333333334,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Left.png": {
+        "mae": 0.15755895833333333,
+        "changed_fraction": 2.9375e-05,
+        "tile_mae": 1.0764,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Low.png": {
+        "mae": 0.1219725,
+        "changed_fraction": 3.0625e-05,
+        "tile_mae": 1.0433333333333332,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Mix.png": {
+        "mae": 0.13410958333333334,
+        "changed_fraction": 3.75e-05,
+        "tile_mae": 1.1269333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Neutral.png": {
+        "mae": 0.14576458333333334,
+        "changed_fraction": 2.1875e-05,
+        "tile_mae": 0.8816,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_O.png": {
+        "mae": 0.15049479166666666,
+        "changed_fraction": 2e-05,
+        "tile_mae": 1.0242666666666667,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Panel.png": {
+        "mae": 0.15056416666666667,
+        "changed_fraction": 3.25e-05,
+        "tile_mae": 1.2829333333333333,
+        "reference_title_xywh": [
+          101,
+          55,
+          53,
+          28
+        ],
+        "raw_mae": 0.19199229166666668,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Profile.png": {
+        "mae": 0.0876525,
+        "changed_fraction": 2.5e-05,
+        "tile_mae": 1.1538666666666666,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Rake.png": {
+        "mae": 0.148126875,
+        "changed_fraction": 2.125e-05,
+        "tile_mae": 0.9128,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_RakeBlink.png": {
+        "mae": 0.15351479166666668,
+        "changed_fraction": 2.75e-05,
+        "tile_mae": 1.0894666666666666,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Right.png": {
+        "mae": 0.15032166666666666,
+        "changed_fraction": 1.9375e-05,
+        "tile_mae": 1.0242666666666667,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Sad.png": {
+        "mae": 0.14086270833333334,
+        "changed_fraction": 1.75e-05,
+        "tile_mae": 0.9621333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Surprise.png": {
+        "mae": 0.14683354166666668,
+        "changed_fraction": 3.5625e-05,
+        "tile_mae": 0.8821333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_U.png": {
+        "mae": 0.14600708333333334,
+        "changed_fraction": 2.375e-05,
+        "tile_mae": 0.8821333333333333,
+        "passed": true,
+        "exceeded": []
+      },
+      "MToon_Wink.png": {
+        "mae": 0.156176875,
+        "changed_fraction": 2.8125e-05,
+        "tile_mae": 1.076,
+        "passed": true,
+        "exceeded": []
+      }
+    },
+    "failed": [],
+    "passed": true,
+    "count": 52
+  }
+}

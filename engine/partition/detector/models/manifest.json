@@ -1,0 +1,24 @@
+{
+  "opset": 17,
+  "exporter": {
+    "anime-face-detector": "0.1.0",
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "onnx": "1.19.1",
+    "safetensors": "0.8.0"
+  },
+  "models": {
+    "hrnetv2": {
+      "source": "https://huggingface.co/hysts/anime-face-detector-hrnetv2/resolve/9b3435248b26aeb82e2a8578fe9d86d5d57158af/model.safetensors",
+      "source_sha256": "e71271376406a743c01528a0460637fcc06e72aeeea583f85007cc72dc8b7a4a",
+      "onnx_sha256": "e84227ff629c5e962984064de34b4fc044b0ad835a3283dc6262dec45dc83288",
+      "bytes": 38757305
+    },
+    "yolov3": {
+      "source": "https://huggingface.co/hysts/anime-face-detector-yolov3/resolve/afdd4226a79ae8bb81f334dbcffd34f8cc000c38/model.safetensors",
+      "source_sha256": "23bbc708146bcbc1c910f00fe152adbc70d7658d875a0121eaf4ee61d978b2c4",
+      "onnx_sha256": "ef59295612c4b1c32ba6a906a2d01a203252292dc4bff8c16daf0005214182c8",
+      "bytes": 246035559
+    }
+  }
+}

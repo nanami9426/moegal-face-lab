@@ -1,0 +1,1 @@
+bpy-vrm-format==4.10.7 --hash=sha256:6428840d23483ac1f3273237c5ea4cfb0840eeb1045ced1fea6f11874d0b9929

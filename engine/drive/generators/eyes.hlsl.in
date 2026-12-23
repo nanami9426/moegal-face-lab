@@ -1,0 +1,95 @@
+// UE Material Custom expression, output Float3 in sRGB component space.
+struct AoiEyePainter
+{
+float4 ae_tile(Texture2D atlas_tex, SamplerState atlas_smp, float2 p, float4 bounds, float2 pos, float lod) {
+    float2 local_px = clamp(p - bounds.xy, ((float2)-3.0), bounds.zw + ((float2)3.0));
+    float2 outside = abs(local_px - 0.5 * bounds.zw) - 0.5 * bounds.zw;
+    float visible = 1.0 - smoothstep(0.0,2.5,max(outside.x,outside.y));
+    float4 art = atlas_tex.SampleLevel(atlas_smp, (local_px + pos) / @SIZE@, lod);
+    art.a = clamp((art.a * 255.0 - 1.0) / 254.0, 0.0, 1.0);
+    return art * visible;
+}
+
+float3 ae_over(float3 bg, float4 fg) {
+    return fg.rgb + (1.0 - fg.a) * bg;
+}
+
+float2 ae_curves(Texture2D atlas_tex, SamplerState atlas_smp, float2 p) {
+    float4 bytes = atlas_tex.SampleLevel(atlas_smp, p / @SIZE@, 0.0);
+    return (bytes.rb * 256.0 + bytes.ga) * (1.0 / 257.0);
+}
+
+float3 draw_eyes(Texture2D atlas_tex, SamplerState atlas_smp, float2 uv, float3 skin, float2 gaze, float2 blink, float2 brow, float tilt, float happy) {
+    float2 px = uv * @CANVAS@;
+    float2 footprint = fwidth(px);
+    float4 box = @BOX@;
+    float2 px_scale = @SCALE@;
+    float4 area = @REGION@;
+    if (px.x < area.x || px.y < area.y || px.x > area.z || px.y > area.w) {
+        return skin;
+    }
+    float lod = clamp(log2(max(max(footprint.x, footprint.y), 1.0)), 0.0, 2.0);
+    float2 p = uv * box.zw + box.xy;
+    bool r = p.x < @SPLIT@;
+    float4 frame = r ? @R_EYE@ : @L_EYE@;
+    float2 brow_frame = r ? @R_BROW@ : @L_BROW@;
+    float radius = r ? @R_RADIUS@ : @L_RADIUS@;
+    float smile = clamp(happy, 0.0, 1.0);
+    float close_amount = clamp(r ? blink.x : blink.y, 0.0, 1.0);
+    float b = lerp(close_amount, 1.0, 0.34 * smile);
+    float width_px = frame.y;
+    float height_px = frame.w;
+    float side_sign = frame.z;
+    float u = (p.x - frame.x) * side_sign / width_px;
+    float3 rgb = skin;
+    // Within a single eye, the upper lash, lower lash and fold have independent backward maps.
+    if (@EYE_TEST@) {
+        float4 lut = r ? @R_CURVE@ : @L_CURVE@;
+        float2 origin = float2(lut.y + clamp(px.x-lut.x, 0.5, lut.w-0.5), lut.z);
+        float2 open_y = ae_curves(atlas_tex, atlas_smp, origin) * box.w + ((float2)box.y);
+        float2 shape = ae_curves(atlas_tex, atlas_smp, origin + float2(0.0,4.0));
+        float arc = sin(3.14159265 * clamp(@ARC_U@, 0.0, 1.0));
+        float smile_lift = smile * height_px * (0.02 + 0.42 * arc);
+        float closed_y = shape.x * box.w + box.y - smile_lift;
+        float crease_delta = (shape.y - 0.5) * box.w - 0.52 * smile_lift;
+        if (b < 0.9999) {
+            // Collapse only the eye opening. The eye pigment keeps its original height.
+            float2 white_uv = float2(px.x, ((p.y-b*closed_y)/max(1.0-b,0.0001)-box.y)*px_scale.y);
+            float4 white = ae_tile(atlas_tex, atlas_smp, white_uv, r ? @R_white_RECT@ : @L_white_RECT@,
+                                 r ? @R_white_XY@ : @L_white_XY@, lod);
+            float2 delta = clamp(gaze, ((float2)-1.0), ((float2)1.0)) * float2(0.48,-0.30) * radius;
+            float4 iris = ae_tile(atlas_tex, atlas_smp, px - delta*px_scale, r ? @R_iris_RECT@ : @L_iris_RECT@,
+                                r ? @R_iris_XY@ : @L_iris_XY@, lod);
+            float3 ink = white.rgb * (1.0 - iris.a) + iris.rgb * white.a;
+            float aperture = 1.0 - smoothstep(0.978, 1.0, b);
+            rgb = ae_over(rgb, float4(ink,white.a)*aperture);
+            float lower_y = open_y.y + (p.y - lerp(open_y.y,closed_y,b)) / max(0.28,1.0-b);
+            float4 low_lash = ae_tile(atlas_tex, atlas_smp, float2(px.x,(lower_y-box.y)*px_scale.y),
+                                    r ? @R_lower_RECT@ : @L_lower_RECT@,
+                                    r ? @R_lower_XY@ : @L_lower_XY@, lod);
+            rgb = ae_over(rgb, low_lash*(1.0-smoothstep(0.68,1.0,b)));
+        }
+        float tail = @WING@;
+        float rest = open_y.x - tail * 0.062;
+        float now = lerp(rest, closed_y - tail * 0.252, b);
+        float upper_y = rest + (p.y-now)/(1.0-0.56*b);
+        float4 lash = ae_tile(atlas_tex, atlas_smp, float2(px.x, (upper_y-box.y)*px_scale.y),
+                            r ? @R_upper_RECT@ : @L_upper_RECT@, r ? @R_upper_XY@ : @L_upper_XY@, lod);
+        rgb = ae_over(rgb, lash);
+        float4 crease = ae_tile(atlas_tex, atlas_smp, px - float2(0.0, b*crease_delta*px_scale.y),
+                              r ? @R_crease_RECT@ : @L_crease_RECT@, r ? @R_crease_XY@ : @L_crease_XY@, lod);
+        rgb = ae_over(rgb, crease*(1.0-0.75*b));
+    }
+    // Signed tilt lowers the inner tip on both anatomical sides, with a small inward translation.
+    float lift = clamp(r ? brow.x : brow.y, -1.0, 1.0);
+    float angle = clamp(tilt, -1.0, 1.0);
+    float along = clamp((p.x - brow_frame.x) * side_sign / brow_frame.y, -0.5, 0.5);
+    float2 shift = float2(side_sign * angle * width_px * (0.032+0.048*along),
+                      height_px * (-0.215*lift + angle*(0.048+0.39*along)));
+    float4 arch = ae_tile(atlas_tex, atlas_smp, px-shift*px_scale, r ? @R_brow_RECT@ : @L_brow_RECT@,
+                        r ? @R_brow_XY@ : @L_brow_XY@, lod);
+    return clamp(ae_over(rgb,arch), ((float3)0.0), ((float3)1.0));
+}
+};
+AoiEyePainter painter;
+return painter.draw_eyes(EyeAtlas, EyeAtlasSampler, UV.xy, Skin.rgb, Gaze.xy, Blink.xy, Brow.xy, Tilt, Happy);

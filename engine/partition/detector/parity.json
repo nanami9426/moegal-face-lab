@@ -1,0 +1,13 @@
+{
+  "image_sha256": "91f962f96cae71c274f06870f3b94c02c123ee7c0e211f42aac38b708ec99f0a",
+  "reference": "hysts/anime-face-detector 0.1.0 PyTorch CPU",
+  "candidate": "ONNX Runtime CPU",
+  "count": 28,
+  "max_abs_bbox_px": 6.103515625e-05,
+  "max_abs_xy_px": [
+    0.00970458984375,
+    0.01324462890625
+  ],
+  "max_l2_px": 0.016419478033716198,
+  "max_abs_heatmap_peak": 0.00022292137145996094
+}

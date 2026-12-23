@@ -1,0 +1,12 @@
+{
+ "FileVersion":3, "EngineAssociation":"5.8", "Category":"Games",
+ "Description":"Aoi real-time expression sample",
+ "Modules":[{"Name":"AoiLab","Type":"Runtime","LoadingPhase":"Default"}],
+ "Plugins":[
+ {"Name":"VRM4U","Enabled":true},
+ {"Name":"AoiFace","Enabled":true},
+ {"Name":"PythonScriptPlugin","Enabled":true,"TargetAllowList":["Editor"]},
+ {"Name":"EditorScriptingUtilities","Enabled":true,"TargetAllowList":["Editor"]},
+ {"Name":"ModelingToolsEditorMode","Enabled":false}
+ ]
+}

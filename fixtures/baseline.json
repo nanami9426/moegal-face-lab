@@ -1,0 +1,466 @@
+{
+  "schema": 1,
+  "evidence_sha256": "b59cc0aca1d53f0eab9098056047e4da6db71efe76d581c65da2fd1e80880ec9",
+  "characters": {
+    "char01": {
+      "model": {
+        "sha256": "c9e79b537eeaaf1c3f7be700e3d897937e15f343c46505113e362950a90c4004",
+        "skeleton": {
+          "joints": [
+            "Root",
+            "Hips",
+            "Spine",
+            "Chest",
+            "UpperChest",
+            "Neck",
+            "Head",
+            "shoulder.L",
+            "upper_arm.L",
+            "forearm.L",
+            "hand.L",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "toe.L",
+            "shoulder.R",
+            "upper_arm.R",
+            "forearm.R",
+            "hand.R",
+            "thigh.R",
+            "shin.R",
+            "foot.R",
+            "toe.R"
+          ],
+          "sha256": "9ace6e691ea5c750a15efa29f353bb0225d7e00b43b3abc135e13d16815db9b1"
+        },
+        "surfaces": [
+          {
+            "slot": "AutoBody",
+            "vertices": 190360,
+            "triangles": 207997,
+            "uv": 0,
+            "indices": "48d44b3f3110318c7806465a4a0d08ef35d0443cc823ba92ed413aa8d377aa84",
+            "attributes": {
+              "POSITION": "396aef360e96da197adbe64bdfb0b3c60e1700e0b775a5af10259d1d6cfa4489",
+              "NORMAL": "5d5d60f1d99695a3394c8a5bef8b165d0237701c60f2e095bfa6164a8d4a6a5b",
+              "TEXCOORD_0": "b793cbfdd671688886056477f0b37a4fef8e70e26c9d408160c50c96a8fdc66b"
+            }
+          },
+          {
+            "slot": "AutoFace",
+            "vertices": 30578,
+            "triangles": 51741,
+            "uv": 1,
+            "indices": "c8c3742d19484ffab42eb1f821333369b1d54717481d2084398d0c57ac9dcc39",
+            "attributes": {
+              "POSITION": "ba76bb1cf8a04618d863b6b73f1c095b2683c5c17e5efb79993b478c299c69ea",
+              "NORMAL": "e0e1ee731b5334701124798db1444db3727cf1351a09109130fad757a0277afd",
+              "TEXCOORD_0": "bdd1a217466aeee19130caf9652cb270a6bb6358bf6cb7a4d3c77cf9cbd31888",
+              "TEXCOORD_1": "50d77ec0621d447c7cec9cac8adf6b227d6c4a22156cb3f6415567c9046ae80d"
+            }
+          }
+        ],
+        "weights": [
+          {
+            "max_influences": 4,
+            "used_joints": [
+              "Hips",
+              "Spine",
+              "Chest",
+              "UpperChest",
+              "Neck",
+              "Head",
+              "shoulder.L",
+              "upper_arm.L",
+              "forearm.L",
+              "hand.L",
+              "thigh.L",
+              "shin.L",
+              "foot.L",
+              "toe.L",
+              "shoulder.R",
+              "upper_arm.R",
+              "forearm.R",
+              "hand.R",
+              "thigh.R",
+              "shin.R",
+              "foot.R",
+              "toe.R"
+            ],
+            "sum_error": 1.4901161193847656e-07,
+            "minimum": 0.0,
+            "joints_sha256": "beb7551281625dc490807f2e2d86d840849e99fc41ee484bad1ef279c6804125",
+            "weights_sha256": "00e2c7b747156c576baaad57a7cc6decc07a752b74f4da5a0b873ccf4887be6a"
+          },
+          {
+            "max_influences": 1,
+            "used_joints": [
+              "Head"
+            ],
+            "sum_error": 0.0,
+            "minimum": 0.0,
+            "joints_sha256": "aa9674dcf4ebba11162d57605833ed414a55af598301536d31e87dc1919d2cdd",
+            "weights_sha256": "0d829f20b007429bd117387f0743ad30e6370db2a73962f2ef1fa048cfd06480"
+          }
+        ],
+        "morphs": {
+          "names": [
+            "Blink_R",
+            "Blink_L",
+            "HappyEyes",
+            "Joy",
+            "Angry",
+            "Sad",
+            "Surprise",
+            "Viseme_A",
+            "Viseme_I",
+            "Viseme_U",
+            "Viseme_E",
+            "Viseme_O",
+            "LookLeft",
+            "LookRight",
+            "LookUp",
+            "LookDown",
+            "IrisSmall",
+            "IrisLarge",
+            "JawOpen",
+            "TongueUp",
+            "JoyBrow",
+            "JoyLid_R",
+            "JoyLid_L",
+            "JoyMouth",
+            "AngryBrow",
+            "AngryLid_R",
+            "AngryLid_L",
+            "AngryMouth",
+            "SadBrow",
+            "SadLid_R",
+            "SadLid_L",
+            "SadMouth",
+            "SurpriseBrow",
+            "SurpriseLid_R",
+            "SurpriseLid_L",
+            "SurpriseMouth",
+            "BlinkMid_R",
+            "BlinkMid_L"
+          ],
+          "deltas": [
+            "4f1540d49b3e3e1c1097831cd05c5a73825178a31e4609ef0fa65928c16cecec",
+            "6bf6386a365c305b25348b9885b0e6bf297686d6d22c088e3e4c6c14638ccff8"
+          ]
+        },
+        "source_sha256": "f0492d4da134360a95ed12c9f3d93c1e069d824c8a5585a4373ea246f0b8541d"
+      },
+      "review": [
+        "brow_L_fringe_occlusion",
+        "brow_R_fringe_occlusion",
+        "brow_area_asymmetry",
+        "check_oblique_inner_lids",
+        "detected_brow_lengths_asymmetric",
+        "inspect_occluded_eyebrow_ends",
+        "mouth_thin_on_uv0"
+      ],
+      "inputs": {
+        "input_sha256": "e8808763d5dd574297510ffc5932435e6e4eb4ca042c86356702c453b6a78520",
+        "front_sha256": null,
+        "reference": false,
+        "chin_strength": 0.0,
+        "repaired_normals": 0
+      },
+      "neutral_sha256": "c3539273b493daafeb920035724d9a3856bd583b81cdc7b1a441438112f34adf",
+      "prepared_sha256": "e8808763d5dd574297510ffc5932435e6e4eb4ca042c86356702c453b6a78520",
+      "screens": {
+        "frames": [
+          "Custom_A.png",
+          "Custom_Angry.png",
+          "Custom_Blink.png",
+          "Custom_BlinkLow.png",
+          "Custom_BlinkSide.png",
+          "Custom_E.png",
+          "Custom_FollowOff.png",
+          "Custom_FollowOn.png",
+          "Custom_Full.png",
+          "Custom_Half.png",
+          "Custom_I.png",
+          "Custom_Joy.png",
+          "Custom_Left.png",
+          "Custom_Low.png",
+          "Custom_Mix.png",
+          "Custom_Neutral.png",
+          "Custom_O.png",
+          "Custom_Panel.png",
+          "Custom_Profile.png",
+          "Custom_Rake.png",
+          "Custom_RakeBlink.png",
+          "Custom_Right.png",
+          "Custom_Sad.png",
+          "Custom_Surprise.png",
+          "Custom_U.png",
+          "Custom_Wink.png",
+          "MToon_A.png",
+          "MToon_Angry.png",
+          "MToon_Blink.png",
+          "MToon_BlinkLow.png",
+          "MToon_BlinkSide.png",
+          "MToon_E.png",
+          "MToon_FollowOff.png",
+          "MToon_FollowOn.png",
+          "MToon_Full.png",
+          "MToon_Half.png",
+          "MToon_I.png",
+          "MToon_Joy.png",
+          "MToon_Left.png",
+          "MToon_Low.png",
+          "MToon_Mix.png",
+          "MToon_Neutral.png",
+          "MToon_O.png",
+          "MToon_Panel.png",
+          "MToon_Profile.png",
+          "MToon_Rake.png",
+          "MToon_RakeBlink.png",
+          "MToon_Right.png",
+          "MToon_Sad.png",
+          "MToon_Surprise.png",
+          "MToon_U.png",
+          "MToon_Wink.png"
+        ],
+        "size": [
+          1600,
+          1000
+        ],
+        "prefix": "Reports/Character01/UE/"
+      },
+      "source_neutral_sha256": "31a8d7e22ac7aa667a133852f61a7cca6beeebe1d887b43dc30994750e6a98a9"
+    },
+    "char02": {
+      "model": {
+        "sha256": "fa546080a11b8cb2dc0eaa84e8df4e08d0a5e32ec6ec61d340eddbe38910aa29",
+        "skeleton": {
+          "joints": [
+            "Root",
+            "Hips",
+            "Spine",
+            "Chest",
+            "UpperChest",
+            "Neck",
+            "Head",
+            "shoulder.L",
+            "upper_arm.L",
+            "forearm.L",
+            "hand.L",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "toe.L",
+            "shoulder.R",
+            "upper_arm.R",
+            "forearm.R",
+            "hand.R",
+            "thigh.R",
+            "shin.R",
+            "foot.R",
+            "toe.R"
+          ],
+          "sha256": "79562a44933d7541e011c7ab3c255c0e3028cd8b9a3be4d3a16d57028974df50"
+        },
+        "surfaces": [
+          {
+            "slot": "AutoBody",
+            "vertices": 179740,
+            "triangles": 207997,
+            "uv": 0,
+            "indices": "9f004562d8d778c4bfe3305499fcdc9a8325e9dde504c6fd8ae1bd787c7fa462",
+            "attributes": {
+              "POSITION": "8c614d39263a969064de90e68c8f1b4de0eb7fc0fdd5c3ddeeba277ff86e5f11",
+              "NORMAL": "c75c5aba1e016112eb0e2029bac81991debfcfab9d69ae4d4a8be7a2cd79b079",
+              "TEXCOORD_0": "91d5caa0dc42e77533271df81bf10609ee3c22fdfcc5f55a2e6c127828fe8eb0"
+            }
+          },
+          {
+            "slot": "AutoFace",
+            "vertices": 35924,
+            "triangles": 59759,
+            "uv": 1,
+            "indices": "2d21a9f6e336f5489f828b8ce615488fd701a552f68d8a6265a9b90f3a78b8b7",
+            "attributes": {
+              "POSITION": "a57ef5b11abd7db15eea042e553e40ed7862982f2c3f148d564b37cb6009a39d",
+              "NORMAL": "40d0ba289981431595f291fb43a9f61b233b95b11f8155a9c68dc2515e02f2f2",
+              "TEXCOORD_0": "1f5a9f37eeb3ca325c7fb7c2cb229be9354e021f48728e9bc25483d6ccce64d0",
+              "TEXCOORD_1": "00a32ad8ad0e1cb85c3963ad6453d8eef3425d09d80a129c8203bf0199412873"
+            }
+          }
+        ],
+        "weights": [
+          {
+            "max_influences": 4,
+            "used_joints": [
+              "Hips",
+              "Spine",
+              "Chest",
+              "UpperChest",
+              "Neck",
+              "Head",
+              "shoulder.L",
+              "upper_arm.L",
+              "forearm.L",
+              "hand.L",
+              "thigh.L",
+              "shin.L",
+              "foot.L",
+              "toe.L",
+              "shoulder.R",
+              "upper_arm.R",
+              "forearm.R",
+              "hand.R",
+              "thigh.R",
+              "shin.R",
+              "foot.R",
+              "toe.R"
+            ],
+            "sum_error": 1.367006916552782e-07,
+            "minimum": 0.0,
+            "joints_sha256": "cc2316127ad4d9ed8907b0d01441aafaf86c565d7ece96a4844366dbbdd326d4",
+            "weights_sha256": "82ef0a545dfcec48edfb7b379579bf591c420fe6265823da6b4e38ef5ba9a300"
+          },
+          {
+            "max_influences": 1,
+            "used_joints": [
+              "Head"
+            ],
+            "sum_error": 0.0,
+            "minimum": 0.0,
+            "joints_sha256": "2b87643c1ad0c49f84aab76993342c85158c6e0d7723f10eacadbaf3aac3c400",
+            "weights_sha256": "343e2c01c889e43863811ba6a37c93a23e05f1a9a94420c31ee53c996fb43629"
+          }
+        ],
+        "morphs": {
+          "names": [
+            "Blink_R",
+            "Blink_L",
+            "HappyEyes",
+            "Joy",
+            "Angry",
+            "Sad",
+            "Surprise",
+            "Viseme_A",
+            "Viseme_I",
+            "Viseme_U",
+            "Viseme_E",
+            "Viseme_O",
+            "LookLeft",
+            "LookRight",
+            "LookUp",
+            "LookDown",
+            "IrisSmall",
+            "IrisLarge",
+            "JawOpen",
+            "TongueUp",
+            "JoyBrow",
+            "JoyLid_R",
+            "JoyLid_L",
+            "JoyMouth",
+            "AngryBrow",
+            "AngryLid_R",
+            "AngryLid_L",
+            "AngryMouth",
+            "SadBrow",
+            "SadLid_R",
+            "SadLid_L",
+            "SadMouth",
+            "SurpriseBrow",
+            "SurpriseLid_R",
+            "SurpriseLid_L",
+            "SurpriseMouth",
+            "BlinkMid_R",
+            "BlinkMid_L"
+          ],
+          "deltas": [
+            "23694ba4a90c66c1c321efbe055f3add2a7d5f281c9b11ed167f58a938e3fda9",
+            "98c18f3c0679849a081a8bcc4d3b488f3f1ee2a4793cc403b59f226e465a1839"
+          ]
+        },
+        "source_sha256": "fea8b441ea91c3ffe60138351976ed1f433fcaa41e2681e2112d05b8abfb8238"
+      },
+      "review": [
+        "brow_L_fringe_occlusion",
+        "brow_L_weak_line",
+        "brow_R_fringe_occlusion",
+        "check_oblique_inner_lids",
+        "dark_neck_line",
+        "inspect_occluded_eyebrow_ends",
+        "mouth_thin_on_uv0"
+      ],
+      "inputs": {
+        "input_sha256": "f6ceebb6c6a08d056580d0d806a9dbab6fc4993919ea6d8144a7e118a2863773",
+        "front_sha256": "6989f343589c194d07a8447dc463af5354abadf83c28b7b6964fcce6379fc6d4",
+        "reference": false,
+        "chin_strength": 1.0,
+        "repaired_normals": 4
+      },
+      "neutral_sha256": "5d1b170acf25b0c9d4500ee49d0a6a6efb2fb96cc4bc295a7114b08b63d0eb48",
+      "prepared_sha256": "53cd13b5d3d2231cb18db5c5a5d28ada25c995c0165470c24bebdf4b662168d2",
+      "screens": {
+        "frames": [
+          "Custom_A.png",
+          "Custom_Angry.png",
+          "Custom_Blink.png",
+          "Custom_BlinkLow.png",
+          "Custom_BlinkSide.png",
+          "Custom_E.png",
+          "Custom_FollowOff.png",
+          "Custom_FollowOn.png",
+          "Custom_Full.png",
+          "Custom_Half.png",
+          "Custom_I.png",
+          "Custom_Joy.png",
+          "Custom_Left.png",
+          "Custom_Low.png",
+          "Custom_Mix.png",
+          "Custom_Neutral.png",
+          "Custom_O.png",
+          "Custom_Panel.png",
+          "Custom_Profile.png",
+          "Custom_Rake.png",
+          "Custom_RakeBlink.png",
+          "Custom_Right.png",
+          "Custom_Sad.png",
+          "Custom_Surprise.png",
+          "Custom_U.png",
+          "Custom_Wink.png",
+          "MToon_A.png",
+          "MToon_Angry.png",
+          "MToon_Blink.png",
+          "MToon_BlinkLow.png",
+          "MToon_BlinkSide.png",
+          "MToon_E.png",
+          "MToon_FollowOff.png",
+          "MToon_FollowOn.png",
+          "MToon_Full.png",
+          "MToon_Half.png",
+          "MToon_I.png",
+          "MToon_Joy.png",
+          "MToon_Left.png",
+          "MToon_Low.png",
+          "MToon_Mix.png",
+          "MToon_Neutral.png",
+          "MToon_O.png",
+          "MToon_Panel.png",
+          "MToon_Profile.png",
+          "MToon_Rake.png",
+          "MToon_RakeBlink.png",
+          "MToon_Right.png",
+          "MToon_Sad.png",
+          "MToon_Surprise.png",
+          "MToon_U.png",
+          "MToon_Wink.png"
+        ],
+        "size": [
+          1600,
+          1000
+        ],
+        "prefix": "Reports/Character02/UE/"
+      },
+      "source_neutral_sha256": "9e27204105ec323f9f8a69fea59ef592bc2db043d8bb0dc6a7f24d41622c7fec"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "aoi-ue-preview": {
+      "command": "D:/Aoi/AoiLab/MCP/.venv/Scripts/python.exe",
+      "args": [
+        "-B", "-X", "utf8",
+        "D:/Aoi/AoiLab/MCP/server.py",
+        "--project", "D:/Aoi/AoiLab/AoiLab.uproject",
+        "--engine", "D:/UE_5.8",
+        "--runs", "D:/Aoi/runs/poses"
+      ]
+    },
+    "aoi-eye-normals": {
+      "command": "D:/Aoi/AoiLab/MCP/.venv/Scripts/python.exe",
+      "args": [
+        "-B", "-X", "utf8",
+        "D:/Aoi/AoiLab/MCP/normals_server.py",
+        "--input", "D:/Aoi/kit/input/Aoi.glb",
+        "--eyes", "D:/Aoi/AoiLab/MCP/eyes.json",
+        "--kit", "D:/Aoi/AoiLab/MCP/mesh",
+        "--runs", "D:/Aoi/runs/normals",
+        "--blender", "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe"
+      ]
+    }
+  }
+}

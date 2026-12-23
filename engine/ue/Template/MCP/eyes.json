@@ -1,0 +1,190 @@
+{
+  "alpha_storage": "art A = 1..255, premultiplied with original opacity",
+  "source_sha256": "ec2716a927389bcb8d4ae05cdff810b1a7c784ac5f584629ccc9d307aaf2413f",
+  "manifest_sha256": "e25fa6ae0725f0d0af2c0471c9a69406540e15eae870a17b4df87bc25e63168a",
+  "layers_sha256": {
+    "R_sclera": "ccc4bcc640cf60620ae21a2b9714f6e5a73bccd052842d1519a7501288aaf7e0",
+    "R_lid_shadow": "6731bb160083f9e93f7d8c6bcee929e9ceb5aaa15daa3d55b7460335a0607b6d",
+    "R_mask": "6d49d681d647106f3d5f74faf65375f63848eb32d1259a8fcb2d132f16291094",
+    "R_iris": "cdfce62feb5f3d9183cce22d2748cff9ad75c961041de103e106ca5d170bcd6d",
+    "R_iris_detail": "fa49bdb3526b6244b7f499ffe6b39c3bcbc59613800cc1090471ab98743ea123",
+    "R_pupil": "fc1b67e2f2bc8e21cd4525b92708e02eab44bc81777dfefe9aaf70cfce4e6cda",
+    "R_highlights": "7e2965e46e3a53bca21cb94512b773112fb0ba962db2ba4f6494281e792f8518",
+    "R_upper_lash": "c5238695f964e33dadfebf7866a74333abbb6dae71e1fa4167a460df8228535f",
+    "R_lower_lash": "45af377f568d25aa8409764659461422d7f6af4d8b7bb91a68b39c6a42d4b6f3",
+    "R_crease": "1799dcbaad082ef4006b0008dff6f432b41e464496c5b6abc62ea1c2ff9c631d",
+    "R_brow": "7800e2b934e011ea3d7fdedf763bd24e7648fea7aad2f2aa0d8c17c9fcc49cd6",
+    "L_sclera": "196ab21cc6385d3161c7289f0bbe4ca5d2b58db045a41b992fd4b2b437300f92",
+    "L_lid_shadow": "73bd41a823e303357ad2523654ac37545d807db5575cb20830e8dfc2109d18e6",
+    "L_mask": "cfad9b664c3571debedc3b10e4b72a64da377364e836c370620d0ca29cb82496",
+    "L_iris": "971e17b6623eef9e03811caca670ba6f51df34c5368dbb62124042edbed3fbea",
+    "L_iris_detail": "ce2c592257febe63937cab9ef5d965f610f098f5f3c0d9f68102d73a4942d0d6",
+    "L_pupil": "e422de5ce67286dd531491173564d716fddd7939946ef929332119239b6cf11e",
+    "L_highlights": "1a68698bf9eb605bef4b67320b1b198876703e36d7932cf9b874e074fd627c6b",
+    "L_upper_lash": "147754ba2e1fd5469401f304822ab40b259c592a4f7e39060e564d2e15664d39",
+    "L_lower_lash": "47a4f053eb3da8baf86f8e6005034b5bb129db9bd38b0a1be7c7fc1484a3e251",
+    "L_crease": "3926b3d995ae2e23c686546ef212a23db5a61ebd13e3345fbfa0dced989bafd0",
+    "L_brow": "1489a478c1ac5cd199f635c899597248602c6297004928fca657781a33f12af5"
+  },
+  "canvas_px": [
+    3072,
+    3072
+  ],
+  "viewBox": [
+    -0.5,
+    -0.5,
+    1536.0,
+    1536.0
+  ],
+  "atlas_px": [
+    2048,
+    1024
+  ],
+  "gaze_radii": [
+    0.48,
+    0.3
+  ],
+  "sampler": "EyeAtlas",
+  "premultiplied_srgb": true,
+  "crops": {
+    "R_white": [
+      691,
+      1163,
+      528,
+      342
+    ],
+    "R_iris": [
+      816,
+      1144,
+      338,
+      377
+    ],
+    "R_upper": [
+      591,
+      1091,
+      635,
+      213
+    ],
+    "R_lower": [
+      673,
+      1268,
+      497,
+      239
+    ],
+    "R_crease": [
+      745,
+      1026,
+      426,
+      121
+    ],
+    "R_brow": [
+      591,
+      760,
+      720,
+      118
+    ],
+    "L_white": [
+      1843,
+      1161,
+      524,
+      350
+    ],
+    "L_iris": [
+      1906,
+      1152,
+      329,
+      367
+    ],
+    "L_upper": [
+      1836,
+      1089,
+      630,
+      218
+    ],
+    "L_lower": [
+      1893,
+      1268,
+      492,
+      245
+    ],
+    "L_crease": [
+      1891,
+      1023,
+      422,
+      125
+    ],
+    "L_brow": [
+      1795,
+      761,
+      412,
+      46
+    ]
+  },
+  "origins": {
+    "R_white": [
+      8,
+      8
+    ],
+    "L_white": [
+      552,
+      8
+    ],
+    "R_iris": [
+      1092,
+      8
+    ],
+    "L_iris": [
+      1446,
+      8
+    ],
+    "R_lower": [
+      8,
+      401
+    ],
+    "L_lower": [
+      521,
+      401
+    ],
+    "L_upper": [
+      1029,
+      401
+    ],
+    "R_upper": [
+      8,
+      662
+    ],
+    "R_brow": [
+      659,
+      662
+    ],
+    "L_brow": [
+      1395,
+      662
+    ],
+    "R_crease": [
+      8,
+      891
+    ],
+    "L_crease": [
+      450,
+      891
+    ]
+  },
+  "curve_width": 768,
+  "eyes": {
+    "R": {
+      "curve_data": "float4(527.000000000, 888.000000000, 893.000000000, 768.000000000)",
+      "eye": "float4(345.000000000, 247.000000000, 1.000000000, 171.000000000)",
+      "brow": "float2(475.000000000, 360.000000000)"
+    },
+    "L": {
+      "curve_data": "float4(1772.000000000, 888.000000000, 909.000000000, 768.000000000)",
+      "eye": "float4(1183.000000000, 245.000000000, -1.000000000, 175.000000000)",
+      "brow": "float2(1000.000000000, 206.000000000)"
+    }
+  },
+  "sha256": {
+    "eyes.png": "c70ba9535f2105ef1f62bac9a5bb7880be527b1b5bfb533e8aa3a1d168b8e766",
+    "eyes.hlsl": "85257e4f013fd9e9f308be20eaf862cbcb627715733da60675104c63d76b714a"
+  }
+}
